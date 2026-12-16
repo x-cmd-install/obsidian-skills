@@ -35,7 +35,7 @@ Total: **113** lines of code across **18** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 58,922 · **Forks**: 4,091 · **Open issues**: 65 · **Contributors**: 30
+- **Stars**: 59,012 · **Forks**: 4,100 · **Open issues**: 65 · **Contributors**: 30
 
 ## Totals (cumulative)
 
@@ -45,12 +45,12 @@ Total: **113** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 5 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 6 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 6 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-16 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 6 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 6 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-26 | 6 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -67,4 +67,4 @@ Install metadata for obsidian-skills lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:53:56Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:55:26Z._
